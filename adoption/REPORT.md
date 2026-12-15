@@ -4,6 +4,7 @@ Collected weekly by `scripts/collect-adoption.py`. Weeks run Monday to Monday, U
 
 | Week | Hosted runs | Showcase (live) | PyPI | npm | crates.io | Stars | External issues | External PRs | TTFS |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-12-07 | 2 | 2 | 191 | 195 | 1670 | 0 | 0 | 0 | — |
 | 2026-11-30 | 1 | 1 | 316 | 348 | 5915 | 0 | 0 | 0 | — |
 | 2026-11-23 | 1 | 1 | 315 | 233 | 19259 | 0 | 0 | 0 | — |
 | 2026-11-16 | 2 | 2 | 167 | 275 | 4316 | 0 | 0 | 0 | — |
